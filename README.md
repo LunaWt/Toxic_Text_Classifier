@@ -35,8 +35,7 @@ This gap suggests the model is stronger on frequent labels and weaker on rarer o
 ```text
 .
 |-- dataset/
-|   |-- train.csv
-|   `-- test.csv
+|   `-- train.csv
 |-- main.py
 |-- best_toxic_model.pt
 |-- tfidf_vectorizer.joblib
