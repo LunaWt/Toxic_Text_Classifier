@@ -5,5 +5,4 @@ __pycache__/
 *.pyd
 .Python
 .vscode/
-план_обучения (1).md
 dataset/test.csv
